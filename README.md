@@ -1,2 +1,15 @@
-# fuzzy-guacamole
-HIIIII
+<!DOCTYPE html>
+<html lang="en">
+<head>
+ <meta charset="UTF-8>
+     <title>Simple Pong Game</title>
+         <link rel="stylesheet" href="style.css">
+         </head>
+         <body>
+           <div id="scoreboard">
+            <span id="score-left">0</span> : <span id="score-right">0</span>
+             </div>
+                <canvas id="pong" width="800" height="500"></canvas>
+                 <script src="pong.js"></script>
+                 </body>
+                 </html>
